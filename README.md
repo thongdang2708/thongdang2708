@@ -26,20 +26,6 @@
 
 <br />
 
-02/12/2024 - Current: Software Engineer at Nokia
-
-- Developed and optimized back-end services and REST APIs using Java, Spring Boot, and Spring Security. 
-- Delivered 3 front-end features in React and JavaScript, working across the full stack alongside back-end development. 
-- Developed features for an internal bug-fixing agent and maintained its lab environments in Linux environment. 
-- Designed and built internal automation workflows using n8n. 
-- Built an observability pipeline that collects container logs into Loki and exports metrics to Prometheus, with Grafana dashboards for monitoring. 
-- Built and maintained automated regression tests with Robot Framework, keeping the CI pipeline reliable.   
-- Tailored network metadata and deployed it to an in-house storage environment. 
-- Developed features, maintained, and fixed bugs in a Java legacy codebase for desktop applications and command-line tools used in a network configuration management system
-- Evaluated security vulnerabilities identified by Claude Mythos scans, assessing severity and prioritizing issues for remediation
-- Integrated AI development tools such as Cursor and GitHub Copilot into development workflows.
-- Contributed to Security Agents development
-
 05/06/2023 - 05/12/2023: A Software Engineering Intern at Nubedian GmbH, Germany.
 
 - Developed 13 new ReactJS front-end features together with updating and persisting data into the server side and database with Java Spring Boot framework and MariaDB SQL database for Caseform, a healthcare system company project.
@@ -64,6 +50,22 @@
 - Led full-stack development with ReactJS and Spring Boot frameworks for 7 features, resolved 10 functional bugs, and reviewed 9 pull requests.
 - Implemented searching and pagination functionalities from server side to client side.
 - Managed pods in Kubernetes for efficient deployment and scaling.
+
+<br />
+
+02/12/2024 - Current: Software Engineer at Nokia
+
+- Developed and optimized back-end services and REST APIs using Java, Spring Boot, and Spring Security. 
+- Delivered 3 front-end features in React and JavaScript, working across the full stack alongside back-end development. 
+- Developed features for an internal bug-fixing agent and maintained its lab environments in Linux environment. 
+- Designed and built internal automation workflows using n8n. 
+- Built an observability pipeline that collects container logs into Loki and exports metrics to Prometheus, with Grafana dashboards for monitoring. 
+- Built and maintained automated regression tests with Robot Framework, keeping the CI pipeline reliable.   
+- Tailored network metadata and deployed it to an in-house storage environment. 
+- Developed features, maintained, and fixed bugs in a Java legacy codebase for desktop applications and command-line tools used in a network configuration management system
+- Evaluated security vulnerabilities identified by Claude Mythos scans, assessing severity and prioritizing issues for remediation
+- Integrated AI development tools such as Cursor and GitHub Copilot into development workflows.
+- Contributed to Security Agents development
 
 <br />
 
